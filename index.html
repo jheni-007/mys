@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiência Secreta 💙</title>
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+</head>
+
+<body>
+    <!-- ☁️ NUVENS -->
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+<div class="cloud cloud4"></div>
+
+<!-- ✨ BRILHOS -->
+<div class="sparkle small" style="top:10%; left:20%;"></div>
+<div class="sparkle medium" style="top:15%; left:60%;"></div>
+<div class="sparkle big" style="top:25%; left:80%;"></div>
+
+<div class="sparkle small" style="top:40%; left:30%;"></div>
+<div class="sparkle medium" style="top:50%; left:70%;"></div>
+<div class="sparkle big" style="top:65%; left:50%;"></div>
+
+<div class="sparkle small" style="top:75%; left:20%;"></div>
+<div class="sparkle medium" style="top:85%; left:60%;"></div>
+<div class="sparkle big" style="top:90%; left:40%;"></div>
+
+  <!-- 🔐 Página 1 -->
+  <div class="container" id="page1">
+    <h2>🔐 Etapa 1</h2>
+
+    <p>
+      Descubra a senha para ir para a próxima página.<br>
+      Dica: É uma data
+    </p>
+
+    <p><b>Obs: Não me pergunte por mensagem</b></p>
+
+    <input type="password" id="senha1" placeholder="Digite a senha">
+    <br>
+    <button onclick="verificar1()">Entrar</button>
+  </div>
+
+  <!-- 🔒 Página 2 -->
+  <div class="container hidden" id="page2">
+    <h2>🔒 Etapa 2</h2>
+
+    <p>
+      Descubra a senha para ir para a próxima página.<br>
+      Mas você apenas poderá ir para a próxima página no dia após da primeira senha.
+    </p>
+
+    <p><b>Obs: Te mandarei a senha no chat, na nuvem do cantinho.</b></p>
+
+    <input type="password" id="senha2" placeholder="Digite a senha">
+    <br>
+    <button onclick="verificar2()">Avançar</button>
+  </div>
+
+  <!-- ✨ Página Final -->
+  <div class="container hidden" id="page3">
+    <h2>✨ Surpresa</h2>
+    <p>Você chegou até aqui 💙</p>
+  </div>
+
+  <!-- 💬 Botão do chat -->
+  <div class="chat-icon" onclick="toggleChat()">
+    🌥️
+    <span>Chat</span>
+  </div>
+
+  <!-- 💬 Chat -->
+  <div class="chat-box" id="chatBox">
+    <div class="chat-messages" id="msgs"></div>
+
+    <div style="display:flex">
+      <input id="msgInput" placeholder="Digite...">
+      <button onclick="enviar()">Enviar</button>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
